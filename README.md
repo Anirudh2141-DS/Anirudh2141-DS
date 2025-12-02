@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I’m Anirudh 👋
 
-<!--
-**Anirudh2141-DS/Anirudh2141-DS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML Engineer focused on risk, DeFi, and self-optimizing ML systems.
 
-Here are some ideas to get you started:
+### What I build
+- **Gateway ML Studio** - Auto ML control plane with SLO based routing and drift detection
+- **DeFi Depeg Sentinel** - Stablecoin pool anomaly detector with tokenized incentives
+- **HQMRE** - Hybrid quant market risk engine (MC + GARCH + ML + RAG)
+- **AI Travel Planner** - 3 day itineraries with live web and ratings
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I live in
+Python • PyTorch • XGBoost • scikit learn • Streamlit • FastAPI • MLflow • AWS • RAG pipelines
+
+### If you are hiring
+Check pinned repos on my profile for full code, architecture diagrams, and notebooks.
